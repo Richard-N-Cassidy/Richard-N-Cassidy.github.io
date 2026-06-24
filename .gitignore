@@ -13,3 +13,17 @@ assets/rendercv/rendercv_output/*.typ
 Gemfile.lock
 node_modules/
 vendor
+
+# --- Local-only: never published to the live site ---
+# Obsidian app config
+.obsidian/
+# Private planning notes
+_vault/
+# Obsidian note templates
+Templates/
+# Staging area for assets not yet placed
+things to add/
+# macOS folder metadata
+.DS_Store
+# stray test file
+.__write_test
