@@ -1,0 +1,46 @@
+---
+layout: default
+---
+{% assign p = site.data.profile %}
+
+<section class="hero">
+  <img class="hero-photo" src="{{ p.photo | relative_url }}" alt="Portrait of {{ p.name }}" width="600" height="750">
+  <div class="hero-text">
+    <h1>{{ p.name }}</h1>
+    <p class="hero-title">{{ p.title }}</p>
+    <div class="bio">{{ p.bio | markdownify }}</div>
+    <div class="hero-actions">
+      <ul class="icon-links">
+        {% for link in p.links %}
+          {% assign icon_name = link.icon %}
+          <li><a href="{{ link.url }}" aria-label="{{ link.label }}" title="{{ link.label }}">{% include icon.html %}</a></li>
+        {% endfor %}
+      </ul>
+      {% assign icon_name = "download" %}
+      <a class="btn-cta" href="{{ p.cv_pdf | relative_url }}">{% include icon.html %} Download CV</a>
+    </div>
+  </div>
+</section>
+
+<section class="section" id="timeline">
+  <h2>Timeline</h2>
+  <ul class="tl-legend" aria-label="Legend">
+    {% assign icon_name = "education" %}<li class="tl-education"><span class="tl-swatch"></span>{% include icon.html %} Education</li>
+    {% assign icon_name = "research" %}<li class="tl-research"><span class="tl-swatch"></span>{% include icon.html %} Research</li>
+    {% assign icon_name = "award" %}<li class="tl-award"><span class="tl-swatch"></span>{% include icon.html %} Awards</li>
+  </ul>
+
+  <ol class="tl-list">
+    {% for item in site.data.timeline %}
+      {% assign icon_name = item.type %}
+      <li class="tl-item tl-{{ item.type }}">
+        <div class="tl-card">
+          <h3 class="tl-title"><span class="tl-icon">{% include icon.html %}</span>{{ item.title }}</h3>
+          <p class="tl-org">{{ item.org }}</p>
+          <p class="tl-meta">{% if item.location and item.location != "" %}{{ item.location }} · {% endif %}{{ item.dates }}</p>
+        </div>
+        <span class="tl-dot" aria-hidden="true"></span>
+      </li>
+    {% endfor %}
+  </ol>
+</section>

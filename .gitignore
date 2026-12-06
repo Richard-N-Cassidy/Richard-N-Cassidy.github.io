@@ -1,18 +1,10 @@
-_site
-.bundle
-.DS_store
-.idea
-.jekyll-cache
-.jekyll-metadata
-.ruby-version
-.sass-cache
-.tweet-cache
-.venv
-assets/libs/
-assets/rendercv/rendercv_output/*.typ
-Gemfile.lock
-node_modules/
-vendor
+# Jekyll build output (made by GitHub, never committed)
+_site/
+.jekyll-cache/
+.sass-cache/
+
+# macOS folder metadata
+.DS_Store
 
 # --- Local-only: never published to the live site ---
 # Obsidian app config
@@ -21,9 +13,7 @@ vendor
 _vault/
 # Obsidian note templates
 Templates/
-# Staging area for assets not yet placed
+# Staging area for files not yet placed
 things to add/
-# macOS folder metadata
-.DS_Store
-# stray test file
-.__write_test
+# Preview images saved by Claude
+Claude outputs/

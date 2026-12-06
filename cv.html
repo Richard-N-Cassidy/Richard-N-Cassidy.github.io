@@ -1,0 +1,47 @@
+---
+layout: default
+title: CV
+permalink: /cv/
+---
+{% assign p = site.data.profile %}
+
+<div class="cv-header">
+  <div>
+    <h1>Curriculum Vitae</h1>
+    <p class="hero-title">{{ p.name }} · {{ p.title }}</p>
+  </div>
+  {% assign icon_name = "download" %}
+  <a class="btn-cta" href="{{ p.cv_pdf | relative_url }}">{% include icon.html %} Download PDF</a>
+</div>
+
+{% for section in site.data.cv %}
+  <section class="section cv-section">
+    <h2>{{ section.heading }}</h2>
+
+    {% if section.type == "publications" %}
+      <ol class="pub-list">
+        {% for pub in site.data.publications.published %}
+          {% include publication.html %}
+        {% endfor %}
+      </ol>
+    {% else %}
+      {% for e in section.entries %}
+        <div class="cv-entry">
+          <div class="cv-dates">{{ e.dates }}</div>
+          <div class="cv-body">
+            {% if e.title %}<p class="cv-title">{{ e.title }}</p>{% endif %}
+            {% if e.org or e.location %}
+              <p class="cv-org">{% if e.org %}<em>{{ e.org }}</em>{% endif %}{% if e.org and e.location %} · {% endif %}{{ e.location }}</p>
+            {% endif %}
+            {% if e.note %}<p class="cv-note">{{ e.note }}</p>{% endif %}
+            {% if e.details %}
+              <ul class="cv-details">
+                {% for d in e.details %}<li>{{ d }}</li>{% endfor %}
+              </ul>
+            {% endif %}
+          </div>
+        </div>
+      {% endfor %}
+    {% endif %}
+  </section>
+{% endfor %}

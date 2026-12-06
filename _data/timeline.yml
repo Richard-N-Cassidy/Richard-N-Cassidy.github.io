@@ -1,0 +1,77 @@
+# ============================================================
+#  ABOUT PAGE TIMELINE — one line of entries, oldest first
+#
+#  type sets the color and icon. Use one of:
+#    education   (blue)
+#    research    (green)
+#    award       (gold)
+#
+#  To add an entry: copy a block that starts with "- type:" and edit it.
+#  Leave out location if it doesn't apply.
+# ============================================================
+
+- type: education
+  title: "B.S. Biology, Magna Cum Laude"
+  org: "Creighton University, Honors Program"
+  location: "Omaha, NE"
+  dates: "2015 – 2019"
+
+- type: education
+  title: "Honors Program Semester"
+  org: "University of Glasgow"
+  location: "Glasgow, UK"
+  dates: "Fall 2017"
+
+- type: research
+  title: "Summer Student Fellow"
+  org: "University of Nebraska Medical Center, Eppley Institute for Research in Cancer"
+  location: "Omaha, NE"
+  dates: "2017 – 2018"
+
+- type: research
+  title: "Undergraduate Research Assistant"
+  org: "Creighton University, Biology Department"
+  location: "Omaha, NE"
+  dates: "2018 – 2019"
+
+- type: award
+  title: "NASA Nebraska"
+  org: "Nebraska Academy of Sciences"
+  dates: "2018 – 2019"
+
+- type: research
+  title: "Postbaccalaureate Research Fellow"
+  org: "National Institutes of Health (NIDA and NIA)"
+  location: "Baltimore, MD"
+  dates: "2019 – 2021"
+
+- type: award
+  title: "NIH Intramural Postbaccalaureate Fellowship"
+  org: "National Institutes of Health"
+  dates: "2019 – 2021"
+
+- type: award
+  title: "Outstanding Poster Award"
+  org: "NIH Postbaccalaureate Poster Day"
+  dates: "2021"
+
+- type: education
+  title: "Ph.D. Candidate, Molecular and Cellular Biology"
+  org: "Van Andel Institute, Department of Epigenetics, Fondufe-Mittendorf Lab"
+  location: "Grand Rapids, MI"
+  dates: "2021 – present"
+
+- type: award
+  title: "FASEB Travel Award"
+  org: "Mobile DNA Conference, Malahide, Ireland"
+  dates: "2022"
+
+- type: award
+  title: "NSF Graduate Research Fellowship"
+  org: "National Science Foundation"
+  dates: "2023 – present"
+
+- type: award
+  title: "Travel Scholarship"
+  org: "VAI Metabolism and Nutrition Program"
+  dates: "2025"

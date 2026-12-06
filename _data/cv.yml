@@ -1,189 +1,332 @@
-cv:
-  name: Albert Einstein
-  label: Scientist
-  email: einstein@example.com
-  location: Princeton, NJ
-  image: ""
-  summary: A German-born theoretical physicist, widely ranked among the greatest and most influential scientists of all time
+# ============================================================
+#  CV PAGE — sections appear in this order
+#
+#  Every entry can use these lines (leave out any you don't need):
+#    dates:    "Aug 2021 – present"
+#    title:    main line (bold)
+#    org:      organization or event (italic)
+#    location: "City, ST"
+#    note:     small extra line (e.g. PI name)
+#    details:  bullet points, each starting with "- "
+#
+#  The Publications section is filled in automatically from publications.yml.
+# ============================================================
 
-  social_networks:
-    - network: X
-      username: AlbertEinstein
-    - network: GitHub
-      username: example
-    - network: LinkedIn
-      username: example
+- heading: "Education"
+  entries:
+    - dates: "Aug 2021 – present"
+      title: "Ph.D. Candidate, Molecular and Cellular Biology"
+      org: "Van Andel Institute"
+      location: "Grand Rapids, MI"
+    - dates: "Aug 2015 – May 2019"
+      title: "B.S. Biology, Honors Program, Magna Cum Laude"
+      org: "Creighton University"
+      location: "Omaha, NE"
+    - dates: "Fall 2017"
+      title: "Honors Program Semester Student"
+      org: "University of Glasgow"
+      location: "Glasgow, UK"
 
-  address:
-    street: 2712 Broadway St
-    city: San Francisco
-    region: California
-    postalCode: CA 94115
-    countryCode: US
+- heading: "Research"
+  entries:
+    - dates: "Aug 2021 – present"
+      title: "Ph.D. Candidate"
+      org: "Van Andel Institute, Department of Epigenetics"
+      location: "Grand Rapids, MI"
+      note: "PI: Yvonne Fondufe-Mittendorf, Ph.D."
+      details:
+        - "Identified novel oncogenic functions and nuclear localization of arsenite methyltransferase (AS3MT)."
+        - "Designed and analyzed transcriptomic, metabolomic/lipidomic, proteomic, and CUT&RUN experiments."
+        - "Characterized arsenic-induced metabolic priming prior to environmental carcinogenesis in lung cells."
+        - "Determined biophysical interactions of histone variants and DNA."
+    - dates: "Jul 2019 – Jul 2021"
+      title: "Postbaccalaureate Research Fellow"
+      org: "National Institutes of Health"
+      location: "Baltimore, MD"
+      note: "National Institute on Drug Abuse, Section on Molecular Mechanisms of Cell Stress and Inflammation · PI: Brandon Harvey, Ph.D."
+      details:
+        - "Investigated the role of ion channels during endoplasmic reticulum stress using confocal microscopy and secretion assays."
+        - "Designed dose-response assays to identify small-molecule modulators of ER stress response."
+        - "Created a Python script to produce plasmid construct libraries."
+        - "National Institute on Aging: assessed the response to DNA crosslinking using senescence assays, confocal microscopy, and DNA fiber analysis."
+    - dates: "Aug 2018 – May 2019"
+      title: "Undergraduate Research Assistant"
+      org: "Creighton University, Biology Department"
+      location: "Omaha, NE"
+      note: "PI: Ann Cavanaugh, Ph.D."
+      details:
+        - "Engineered tagged fusion proteins to study the evolution of spindle pole body components in basal eukaryotes."
+    - dates: "May 2018 – Aug 2018"
+      title: "Summer Student Fellow"
+      org: "University of Nebraska Medical Center, Eppley Institute for Research in Cancer"
+      location: "Omaha, NE"
+      details:
+        - "Established intestinal organoid models to investigate kinase signaling in colon cancer."
+    - dates: "Jan 2017 – May 2017"
+      title: "Summer Student Fellow, Undergraduate Research Volunteer"
+      org: "University of Nebraska Medical Center, Eppley Institute for Research in Cancer"
+      location: "Omaha, NE"
+      details:
+        - "Developed a loss-of-function mutant to assess DNA Polα overexpression toxicity phenotype."
 
-  sections:
-    Education:
-      - institution: University of Zurich
-        location: Zurich, Switzerland
-        url: https://www.uzh.ch/
-        area: Physics
-        studyType: PhD
-        start_date: 1900
-        end_date: 1905
-        score: ""
-        courses: "Theory of Relativity"
-        highlights:
-          - Description 1.
-          - Description 2.
+- heading: "Skills"
+  entries:
+    - title: "Wet lab"
+      details:
+        - "CUT&RUN, IP-MS, PLA/SIRF, recombinant nucleosome biochemistry"
+        - "Confocal microscopy, DNA fiber assays, senescence assays"
+        - "Metabolite isotope tracing"
+    - title: "Computational"
+      details:
+        - "Multi-omics analysis: transcriptomics, metabolomics, lipidomics, proteomics"
+        - "R and Python for data analysis and figures"
+        - "Automated image analysis (CellProfiler)"
 
-      - institution: Eidgenössische Technische Hochschule
-        location: Zurich, Switzerland
-        area: Physics
-        studyType: Federal teaching diploma
-        start_date: 1896
-        end_date: 1900
-        highlights:
-          - Description 1.
-          - Description 2.
+- heading: "Publications"
+  type: publications
 
-    Experience:
-      - company: Institute for Advanced Study, Princeton University
-        position: Professor of Theoretical Physics
-        location: Princeton University, NJ
-        start_date: 1933
-        end_date: 1955
-        summary: Teaching at Palmer Physical Laboratory (now 302 Frist Campus Center). While not a professor at Princeton, I associated with the physics professors and continued to give lectures on campus.
-        highlights:
-          - Relativity
-          - Description 2.
+- heading: "Oral Presentations"
+  entries:
+    - dates: "Jun 2026"
+      title: "Arsenic in absentia: Oncogenic functions of an endogenous isoform of arsenite methyltransferase"
+      org: "Biological Methylation Conference, Selected Flash Talk"
+      location: "Malahide, Ireland"
+    - dates: "May 2026"
+      title: "Arsenite methyltransferase exhibits oncogenic phenotypes in human lung cells"
+      org: "Epigenetics Symposium, Selected Short Talk, VAI"
+      location: "Grand Rapids, MI"
+    - dates: "Aug 2025"
+      title: "Arsenite methyltransferase promotes arsenic-independent tumorigenic phenotypes in vitro"
+      org: "VAI Graduate Student Seminar Series"
+      location: "Grand Rapids, MI"
+    - dates: "Dec 2024"
+      title: "Arsenic in absentia: exploring a novel role for arsenite methyltransferase"
+      org: "VAI Graduate Student Seminar Series"
+      location: "Grand Rapids, MI"
+    - dates: "Jun 2024"
+      title: "Metabolic reprogramming by acute and chronic exposure to arsenic"
+      org: "VAI Graduate Student Seminar Series"
+      location: "Grand Rapids, MI"
+    - dates: "Aug 2023"
+      title: "Glutathione and lipid homeostasis are dysregulated in arsenic-induced carcinogenesis"
+      org: "VAI Mass Spectrometry Core, Invited Student Speaker"
+      location: "Grand Rapids, MI"
+    - dates: "Feb 2023"
+      title: "Hauling arsenic: carrying the metabolic load of arsenic exposure"
+      org: "VAI Graduate Student Seminar Series"
+      location: "Grand Rapids, MI"
+    - dates: "May 2020"
+      title: "Potential modulators of exodosis"
+      org: "National Institute on Drug Abuse, Integrative Neuroscience Research Symposium"
+      location: "Baltimore, MD"
+    - dates: "Apr 2019"
+      title: "Experimental evolutionary investigation of protein-protein interactions in large protein complexes"
+      org: "Nebraska Academy of Sciences, Aeronautics and Space Section"
+      location: "Lincoln, NE"
+    - dates: "Apr 2018"
+      title: "Inhibition of the isoprenoid biosynthetic pathway induces the unfolded protein response in pancreatic cancer cell lines"
+      org: "Creighton University Biology Colloquium: Elevator Pitch"
+      location: "Omaha, NE"
 
-      - company: California Institute of Technology
-        position: Visiting Professor
-        location: Pasadena, California, US
-        start_date: 1933
-        end_date: 1933
-        highlights:
-          - Description 1.
-          - Description 2.
+- heading: "Poster Presentations"
+  entries:
+    - dates: "Jun 2026"
+      title: "Arsenic in absentia: Oncogenic functions of an endogenous isoform of arsenite methyltransferase"
+      org: "Biological Methylation Conference"
+      location: "Malahide, Ireland"
+    - dates: "May 2026"
+      title: "Arsenite methyltransferase exhibits oncogenic phenotypes in human lung cells"
+      org: "Epigenetics Symposium, VAI"
+      location: "Grand Rapids, MI"
+    - dates: "Oct 2025"
+      title: "Dynamic metabolic reprogramming by arsenic"
+      org: "17th International Conference on Toxicology"
+      location: "Beijing, China"
+      note: "Travel Award Recipient, VAI Metabolism and Nutrition Program"
+    - dates: "Oct 2024"
+      title: "Metabolic reprogramming by acute and chronic exposure to arsenic"
+      org: "CABTRAC 2024"
+      location: "Kansas City, MO"
+    - dates: "Jul 2024"
+      title: "Metabolic reprogramming by acute and chronic exposure to arsenic"
+      org: "Epigenetics Symposium, Van Andel Institute"
+      location: "Grand Rapids, MI"
+    - dates: "Jun 2023"
+      title: "Glutathione: an epigenetic modulator of arsenic-induced carcinogenesis?"
+      org: "Van Andel Institute Scientific Retreat"
+      location: "Thompsonville, MI"
+    - dates: "May 2021"
+      title: "K+ dysregulation and ER proteostasis"
+      org: "National Institutes of Health Postbaccalaureate Poster Day"
+      location: "Virtual"
+      note: "Outstanding poster award"
+    - dates: "May 2021"
+      title: "K+ channels alter ER exodosis"
+      org: "National Institute on Drug Abuse Poster Day"
+      location: "Virtual"
+    - dates: "Apr 2019"
+      title: "Integration and comparison of fluorescence labeled spindle pole body protein components from K. lactis into S. cerevisiae"
+      org: "Creighton University Honors Day Poster Presentations"
+      location: "Omaha, NE"
+    - dates: "Jul 2018"
+      title: "Organoid establishment for future PKCα investigation"
+      org: "University of Nebraska Summer Undergraduate Research Program Presentations"
+      location: "Omaha, NE"
+    - dates: "Apr 2018"
+      title: "In vitro inhibition of the isoprenoid pathway induces the unfolded protein response in pancreatic cancer cell lines"
+      org: "Creighton University Biology Colloquium"
+      location: "Omaha, NE"
+    - dates: "Jul 2017"
+      title: "DNA polymerase α toxicity is not a result of polymerase active site"
+      org: "University of Nebraska Summer Undergraduate Research Program Presentations"
+      location: "Omaha, NE"
 
-      - company: Kaiser Wilhelm Institute for Physics
-        position: Director
-        location: Berlin, Germany
-        start_date: 1917
-        end_date: 1933
+- heading: "Awards & Fellowships"
+  entries:
+    - dates: "Aug 2023 – present"
+      title: "Graduate Research Fellowship, National Science Foundation, $159,000"
+      details:
+        - "$37,000 stipend and $16,000 for cost-of-education, yearly."
+        - "Awarded to study epigenetic consequences of transposition in response to arsenic."
+    - dates: "Oct 2025"
+      title: "VAI Metabolism and Nutrition Program Travel Scholarship, $800"
+      details:
+        - "Awarded to attend the 17th International Conference on Toxicology."
+    - dates: "Oct 2024"
+      title: "VAI student nominee for the Cancer Biology Training Consortium Retreat (CABTRAC)"
+      details:
+        - "Selected by the Graduate School Dean for full cost coverage after a competitive application process."
+    - dates: "Jun 2022"
+      title: "Federation of American Societies for Experimental Biology (FASEB) Travel Award, $800"
+      details:
+        - "Awarded to attend the Mobile DNA Conference in Malahide, Ireland."
+    - dates: "Jun 2021"
+      title: "Outstanding Poster Award, National Institutes of Health Postbaccalaureate Poster Day"
+    - dates: "Jul 2019 – Jul 2021"
+      title: "NIH Intramural Postbaccalaureate Fellowship, $62,000"
+      details:
+        - "$31,000 yearly for postbaccalaureate research fellowship."
+    - dates: "May 2019"
+      title: "Outstanding Teaching Assistant, Creighton University, Department of Biology"
+    - dates: "Aug 2018 – May 2019"
+      title: "NASA Nebraska, Nebraska Academy of Sciences, $4,000"
+      details:
+        - "Awarded to study evolutionary mechanisms of protein complex assembly in basal eukaryotes."
+    - dates: "Jun – Aug 2018"
+      title: "University of Nebraska Medical Center Summer Research Fellowship, $3,000"
+    - dates: "Jun – Aug 2017"
+      title: "University of Nebraska Medical Center Summer Research Fellowship, $3,000"
 
-      - company: Karl-Ferdinand University
-        position: Professor of Theoretical Physics
-        location: Prague, Czechoslovakia
-        start_date: 1911
-        end_date: 1917
+- heading: "Teaching"
+  entries:
+    - dates: "Fall 2025, 2026"
+      title: "Invited lecture, “Applying for NSF fellowships”"
+      org: "Van Andel Institute Graduate School"
+    - dates: "Summer 2025, 2026"
+      title: "Course Founder & Director (2025), Assistant Course Director (2026), “The Hallmarks of Cancer”"
+      org: "Van Andel Institute Student Research Fellowship Program"
+      details:
+        - "Designed and implemented this course for undergraduates performing summer research."
+        - "Recorded and integrated feedback to provide data for an NIH program grant application."
+    - dates: "Jun 2024"
+      title: "Invited lecturer, “Science careers and mouse experiments”"
+      org: "Van Andel Education Institute"
+    - dates: "May 2023"
+      title: "Invited lecturer, “Modern DNA sequencing technology”"
+      org: "Grand Valley State University"
+    - dates: "Jan 2018 – May 2019"
+      title: "Undergraduate Teaching Assistant"
+      org: "Creighton University"
+      details:
+        - "Cell Structure and Function, Vertebrate Natural History, General Cell and Molecular Biology Laboratory"
+    - dates: "Aug 2016 – May 2019"
+      title: "Drop-In Tutor, Lead Tutor"
+      org: "Creighton University Tutoring Services"
+      details:
+        - "General Biology, Cell Structure and Function, Vertebrate Natural History, Biochemistry, Developmental Biology"
 
-      - company: University of Zurich
-        position: Associate Professor of Theoretical Physics
-        location: Zurich, Switzerland
-        start_date: 1909
-        end_date: 1911
+- heading: "Scientific Mentorship"
+  entries:
+    - dates: "Mar 2026 – Aug 2026"
+      title: "Kieran Balon, VAI Laboratory Aide"
+      details:
+        - "Project: Characterized DNA damage phenotypes in cells overexpressing oncogenic AS3MT."
+        - "Presentation: “DNA damage dynamics of an oncogenic arsenite methyltransferase isoform,” Poster, June 2026"
+        - "Now: Graduate Student, University of Saskatchewan, Department of Biochemistry, Microbiology, and Immunology, Sheldon Lab"
+    - dates: "May 2025 – Aug 2025"
+      title: "Ana Ivanov, Student Research Fellow"
+      details:
+        - "Project: Characterized oncogenic cellular phenotypes due to AS3MT overexpression."
+        - "Presentation: “Emerging functions of arsenite methyltransferase,” Oral Presentation, August 2025"
+        - "Now: Chemist, Upper Midwest Environmental Science Center"
+    - dates: "May 2025 – Jul 2025"
+      title: "Brett Mehling, Student Research Fellow"
+      details:
+        - "Project: Validated genes dysregulated by AS3MT expression using qPCR and western blotting."
+        - "Presentation: “Cancer phenotypes in human bronchial AS3MT overexpression constructs,” Poster, August 2025"
+        - "Now: Lab Technician, University of Michigan, Department of Dermatology, Andrzej A. Dlugosz Lab"
+    - dates: "Sep 2024"
+      title: "Ashlin Slanger, Van Andel Institute Ph.D. Candidate"
+      details:
+        - "Project: Developed chromatin immunoprecipitation-PCR assay for HA-tagged histone variants."
+        - "Now: Ph.D. Candidate, Van Andel Institute, Department of Epigenetics, Laird Lab"
+    - dates: "Jun 2024 – May 2025"
+      title: "Emily Seburn, Student Research Fellow"
+      details:
+        - "Project: Developed a lung cell model expressing AS3MT and tested iAs dose-response assays."
+        - "Presentations: “Protective and secondary functions of human AS3MT,” Poster & Oral Presentation, August 2024; “Protective function and nuclear localization of arsenite methyltransferase,” Poster, November 2024"
+        - "Now: Ph.D. Student, Loyola University Chicago, Interdisciplinary Program in Biomedical Sciences, Department of Cell and Molecular Physiology, Hu Lab"
+    - dates: "Jun 2024 – Aug 2025"
+      title: "Shania Mittendorf, VAI Laboratory Assistant"
+      details:
+        - "Project: Identified dysregulated metabolic genes in arsenic-exposed cells."
+        - "Now: Laboratory Assistant, Van Andel Institute"
+    - dates: "Aug 2018 – May 2019"
+      title: "Creighton University"
+      details:
+        - "Taught high school and undergraduate students techniques including PCR, gel electrophoresis, and yeast cell culture."
 
-    Volunteer:
-      - company: People's Climate March
-        position: Lead Organizer
-        location: Zurich, Switzerland
-        start_date: 2014-04-01
-        end_date: 2015-07-01
-        summary: Lead organizer for the New York City branch of the People's Climate March, the largest climate march in history.
-        highlights:
-          - "Awarded 'Climate Hero' award by Greenpeace for my efforts organizing the march."
-          - "Men of the year 2014 by Time magazine"
-
-    Awards:
-      - title: Nobel Prize in Physics
-        authors:
-          - "Royal Swedish Academy of Sciences"
-        date: 1921-11-01
-        awarder: Royal Swedish Academy of Sciences
-        url: https://www.nobelprize.org/prizes/physics/1921/einstein/biographical/
-        summary: The Nobel Prizes are five separate prizes that, according to Alfred Nobel's will of 1895, are awarded to 'those who, during the preceding year, have conferred the greatest benefit to humankind.'
-
-      - title: Max Planck Medal
-        authors:
-          - "German Physical Society"
-        date: 2029
-        awarder: German Physical Society
-        summary: Awarded for outstanding scientific achievement
-
-    Publications:
-      - title: Zur Elektrodynamik bewegter Körper
-        authors:
-          - Albert Einstein
-        publisher: Annalen der Physik
-        releaseDate: 1905-06-30
-        url: https://en.wikisource.org/wiki/Translation:On_the_Electrodynamics_of_Moving_Bodies
-        summary: It concerned an interpretation of the Michelson–Morley experiment and the properties of light and time. Special relativity incorporates the principle that the speed of light is the same for all inertial observers regardless of the state of motion of the source.
-
-      - title: Über einen die Erzeugung und Verwandlung des Lichtes betreffenden heuristischen Gesichtspunkt
-        authors:
-          - Albert Einstein
-        publisher: Annalen der Physik
-        releaseDate: 1905-03-18
-        url: https://de.wikisource.org/wiki/Über_einen_die_Erzeugung_und_Verwandlung_des_Lichtes_betreffenden_heuristischen_Gesichtspunkt
-        summary: In the second paper, he applied the quantum theory to light to explain the photoelectric effect. In particular, he used the idea of light quanta (photons) to explain experimental results, but stressed the importance of the experimental results. The importance of his work on the photoelectric effect earned him the Nobel Prize in Physics in 1921.
-
-      - title: Die Grundlage der allgemeinen Relativitätstheorie
-        authors:
-          - Albert Einstein
-        publisher: Annalen der Physik
-        releaseDate: 1916-03-20
-        url: https://de.wikisource.org/wiki/Die_Grundlage_der_allgemeinen_Relativitätstheorie
-        summary: The publication of the theory of general relativity made him internationally famous. He was professor of physics at the universities of Zurich (1909–1911) and Prague (1911–1912), before he returned to ETH Zurich (1912–1914).
-
-    Skills:
-      - name: Physics
-        level: Master
-        icon: fa-solid fa-hashtag
-        keywords: "Quantum Mechanics, Quantum Computing, Quantum Information, Quantum Cryptography, Quantum Communication, Quantum Teleportation"
-
-    Languages:
-      - name: German
-        summary: "Native speaker"
-
-      - name: English
-        summary: "Fluent"
-
-    Interests:
-      - name: Physics
-        icon: fa-solid fa-tag
-        keywords: "Quantum Mechanics, Quantum Computing, Quantum Information, Quantum Cryptography, Quantum Communication, Quantum Teleportation"
-
-    Certificates:
-      - name: Machine Learning
-        date: 2018-01-01
-        issuer: Stanford University
-        icon: fa-solid fa-location-dot
-
-      - name: Quantum Computing
-        date: 2018-01-01
-        issuer: Stanford University
-        icon: fa-solid fa-tag
-
-      - name: Quantum Information
-        date: 2018-01-01
-        issuer: Stanford University
-        icon: fa-solid fa-envelope
-
-    Projects:
-      - name: Quantum Computing
-        summary: Quantum computing is the use of quantum-mechanical phenomena such as superposition and entanglement to perform computation. Computers that perform quantum computations are known as quantum computers.
-        highlights:
-          - Quantum Teleportation
-          - Quantum Cryptography
-        start_date: 2018-01-01
-        end_date: 2018-01-01
-
-    References:
-      - name: Professor John Doe
-        icon: fa-solid fa-laptop
-        reference: Lorem ipsum dolor sit amet, consectetur adipiscing elit. Aliquam condimentum, diam quis convallis euismod, arcu mi ullamcorper lorem, a vestibulum nunc magna at sem. Sed in risus ac felis varius blandit.
-
-      - name: Professor Jane Smith
-        icon: fa-solid fa-thumbtack
-        reference: Lorem ipsum dolor sit amet, consectetur adipiscing elit. Aliquam condimentum, diam quis convallis euismod, arcu mi ullamcorper lorem, a vestibulum nunc magna at sem. Sed in risus ac felis varius blandit.
+- heading: "Leadership & Service"
+  entries:
+    - dates: "May 2023 – Aug 2025"
+      title: "Graduate Student Association, Chairman"
+      org: "Van Andel Institute Graduate School"
+      details:
+        - "Organized scientific development and networking activities for graduate students."
+        - "Advocated for student professional interests in the institute."
+        - "Initiated an outreach program for graduate students to share their research with a cancer support network."
+        - "Developed a program to support and organize student preparation and practices for their comprehensive exams."
+    - dates: "Aug 2023 – present"
+      title: "Student Research Fellowship Organizing Committee"
+      org: "Van Andel Institute Graduate School"
+      details:
+        - "Organized programs to support career development and research training for undergraduate students."
+        - "Reimagined the scope, purpose, and funding opportunities to ensure program sustainability."
+        - "Collaborated with professors to organize internships for summer students."
+    - dates: "Aug 2022 – Dec 2023"
+      title: "Dean Search Committee, Graduate Student Representative"
+      org: "Van Andel Institute Graduate School"
+      details:
+        - "Advocated for student opinions in the search for the next graduate school dean."
+        - "Identified finalist candidates to present to the Board of Trustees."
+    - dates: "Aug 2022 – present"
+      title: "Scientific Engager"
+      org: "Van Andel Institute Graduate School"
+      details:
+        - "Presented basic research to elementary and high school students from disadvantaged backgrounds."
+    - dates: "Aug 2022 – May 2024"
+      title: "New Student Mentor"
+      org: "Van Andel Institute Graduate School"
+      details:
+        - "Provided support, guidance, and community to incoming graduate students."
+    - dates: "Aug 2018 – May 2019"
+      title: "Lead Tutor, Office for Academic Success"
+      org: "Creighton University"
+      details:
+        - "Instructed tutoring approaches and pedagogy to science education programs across campus."
+        - "Administered tutoring shifts for other tutors in the organization."
+    - dates: "Aug 2015 – May 2017"
+      title: "Cortina Service and Learning Community"
+      org: "Creighton University"
+      details:
+        - "Organized and participated in volunteer experiences with emphasis on health and community outreach."

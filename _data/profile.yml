@@ -1,0 +1,37 @@
+# ============================================================
+#  YOUR BASIC INFO — home page header, photo, bio and links
+# ============================================================
+
+name: "Richard N. Cassidy"
+title: "Ph.D. Candidate · Department of Epigenetics · Van Andel Institute · Fondufe-Mittendorf Lab"
+
+# Photo and CV file (paths inside the assets/ folder)
+photo: "/assets/img/profile.jpg"
+cv_pdf: "/assets/pdf/Cassidy_CV_2026-12.pdf"
+
+# Your name exactly as it appears in author lists. It gets bolded.
+author_name: "Cassidy RN"
+
+# Bio. Leave a blank line between paragraphs.
+# You can use **bold** and [link text](https://...) here.
+bio: |
+  I'm a Ph.D. candidate and NSF Graduate Research Fellow in the Department of Epigenetics at Van Andel Institute, working in the lab of Dr. Yvonne Fondufe-Mittendorf. I study how the epigenetics and metabolism are reprogrammed by environmental factors like arsenic to promote lung cancer.
+
+# Icon links under your bio.
+# icon must be one of: orcid, scholar, github, linkedin, email
+links:
+  - label: "ORCID"
+    url: "https://orcid.org/0000-0002-1148-0068"
+    icon: orcid
+  - label: "Google Scholar"
+    url: "https://scholar.google.com/citations?user=_hcCSdYAAAAJ&hl=en"
+    icon: scholar
+  - label: "GitHub"
+    url: "https://github.com/Richard-N-Cassidy"
+    icon: github
+  - label: "LinkedIn"
+    url: "https://www.linkedin.com/in/richard-cassidy-738a6965/"
+    icon: linkedin
+  - label: "Email"
+    url: "mailto:richard.cassidy@vai.org"
+    icon: email

@@ -1,0 +1,68 @@
+# ============================================================
+#  PUBLICATIONS — shown on the Publications page and the CV page
+#  Newest first. Papers are grouped by year automatically.
+#  To add a paper, copy a block that starts with "- title:".
+#
+#  Optional lines:
+#    doi:     makes a [DOI] link
+#    summary: the "In one sentence" line (Publications page only)
+#    note:    small tag after the journal, e.g. "Preprint"
+#    links:   extra bracket links, e.g.
+#               links:
+#                 - label: "News"
+#                   url: "https://..."
+# ============================================================
+
+published:
+  - title: "Early metabolic rewiring precedes arsenic-induced carcinogenesis in human lung epithelial cells"
+    authors: "Cassidy RN, Seburn E, Pyman A, Mittendorf S, Hegazy YA, Saintilnord WN, Sheldon R, Fondufe-Mittendorf YN"
+    journal: "Archives of Toxicology"
+    year: 2026
+    doi: "10.1007/s00204-026-04555-0"
+    summary: "Arsenic-exposed lung epithelial cells change their metabolism early, well before they take on cancer-like traits."
+
+  - title: "SATB2 dysregulation generates a novel circular RNA and drives KRAS-like transcriptional reprogramming and transformation-associated phenotypes"
+    authors: "Eleazer R, George S, Shoemaker LJ, Saintilnord WN, Cassidy RN, Pyman A, Lau K, Soper-Hopper MT, Lee H, Chandler DP, Fondufe-Mittendorf YN"
+    journal: "Cell Communication and Signaling"
+    year: 2026
+    doi: "10.1186/s12964-026-03021-9"
+    summary: "Raising SATB2 or its circular RNA, circ3915, is enough to switch on KRAS-like cancer gene programs in lung cells, with no arsenic or driver mutations needed."
+
+  - title: "SELEX identifies high-affinity RNA targets for chromatin-binding proteins PARP1 and MeCP2"
+    authors: "Melikishvili M, De Silva K, Chandler DP, Cassidy RN, Andreeva K, Dhahri H, Rouchka EC, Fondufe-Mittendorf YN"
+    journal: "iScience"
+    year: 2025
+    doi: "10.1016/j.isci.2025.113299"
+    summary: "PARP1 and MeCP2 choose RNA partners by shape rather than sequence: PARP1 favors G-rich RNAs with long stems, MeCP2 C-rich RNAs with large loops and complex folds."
+
+  - title: "Aberrant expression of histone H2B variants reshape chromatin and alter oncogenic gene expression programs"
+    authors: "Saintilnord WN, Hegazy YA, Chesnutt K, Eckstein M, Cassidy RN, Dhahri H, Bennett RL, Melters DP, Lopes E, Fu Z, Lau K, Chandler DP, Poirier MG, Dalal Y, Licht JD, Fondufe-Mittendorf YN"
+    journal: "bioRxiv"
+    year: 2024
+    doi: "10.1101/2024.11.18.624207"
+    note: "Preprint"
+    summary: "Naturally occurring H2B histone variants are dysregulated across cancers and can compact chromatin and shift oncogenic gene programs, much like oncohistones."
+
+  - title: "Epigenomic reprogramming in iAs-mediated carcinogenesis"
+    authors: "George S, Cassidy RN, Saintilnord WN, Fondufe-Mittendorf YN"
+    journal: "Advances in Pharmacology"
+    year: 2023
+    doi: "10.1016/bs.apha.2022.08.004"
+    summary: "A review of how inorganic arsenic, though not a mutagen, drives cancer by remodeling the epigenome, either directly or through reactive oxygen species."
+
+# ------------------------------------------------------------
+# NOT SHOWN ON THE SITE. A holding spot for papers in progress:
+# when one is published, move it up into the published list above.
+# ------------------------------------------------------------
+in_progress:
+  - title: "Arsenic in absentia: Emerging functions of arsenite methyltransferase"
+    authors: "Cassidy RN, Balon KW, Fondufe-Mittendorf YN"
+    status: "Under review, Archives of Toxicology"
+
+  - title: "Isoform-specific AS3MT expression promotes oncogenic phenotypes independent of arsenic"
+    authors: "Cassidy RN, Balon KW, Seburn E, Ivanov A, Mehling B, Damico H, Pyman A, Chandler DP, Fondufe-Mittendorf YN"
+    status: "In preparation"
+
+  - title: "Recurrent alternative AS3MT splice junctions across human tissues and cancers"
+    authors: "Cassidy RN, Chandler DP, Fondufe-Mittendorf YN"
+    status: "In preparation"

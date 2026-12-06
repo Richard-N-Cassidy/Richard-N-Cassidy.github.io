@@ -1,0 +1,13 @@
+# Menu items in the dark header bar, in order.
+
+- title: "About"
+  url: "/"
+- title: "Publications"
+  url: "/publications/"
+- title: "CV"
+  url: "/cv/"
+
+# To show the Resources page later, delete the "# " at the start of the next two lines
+# (and set published: true at the top of resources.md).
+# - title: "Resources"
+#   url: "/resources/"
