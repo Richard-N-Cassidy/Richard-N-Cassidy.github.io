@@ -5,9 +5,12 @@
 name: "Richard N. Cassidy"
 title: "Ph.D. Candidate · Department of Epigenetics · Van Andel Institute · Fondufe-Mittendorf Lab"
 
-# Photo and CV file (paths inside the assets/ folder)
+# Photo (path inside the assets/ folder)
 photo: "/assets/img/profile.jpg"
-cv_pdf: "/assets/pdf/Cassidy_CV_2026-12.pdf"
+
+# CV file, used only by the CV page (currently switched off).
+# Put the PDF in assets/pdf/ and set its name here if you turn the CV page back on.
+# cv_pdf: "/assets/pdf/Cassidy_CV_2026-12.pdf"
 
 # Your name exactly as it appears in author lists. It gets bolded.
 author_name: "Cassidy RN"

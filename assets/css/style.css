@@ -1,5 +1,5 @@
 /* ============================================================
-   Richard N. Cassidy — site styles (v2, 2026-12-06)
+   Richard N. Cassidy — site styles (v6, 2026-12-06)
    To change a color everywhere, edit it once in :root below.
    ============================================================ */
 
@@ -153,45 +153,88 @@ main.container { padding-top: 3rem; padding-bottom: 4rem; }
 }
 .cv-section .pub-list { margin-top: 0.5rem; }
 
-/* ---------- Timeline (one line, colored by type) ---------- */
-/* --type = dot and edge color, --tint = card fill (type at 30% on the page color),
-   --ink = darker text in the same hue */
-.tl-education { --type: var(--river-blue);  --tint: #CDD5DE; --ink: #323E51; }
-.tl-research  { --type: var(--meadow);      --tint: #D2DDB7; --ink: #384A1E; }
-.tl-award     { --type: var(--lichen-gold); --tint: #E7D6B8; --ink: #55411F; }
+/* ---------- Timeline: a colored track per place, events as points ---------- */
+/* Plain entries (education, research) use the main colors;
+   awards and papers get a gold fill with darker gold text. */
+.tl-item  { --dot: var(--lichen-white); --edge: var(--limestone); --fill: var(--moss-wash); --ink: var(--mullion); --head: var(--yew); }
+.tl-award,
+.tl-paper { --dot: var(--lichen-gold); --edge: var(--lichen-gold); --fill: #E7D6B8; --ink: #55411F; --head: #55411F; }
 
-.tl-legend {
-  list-style: none; margin: 0 0 2rem; padding: 0;
-  display: flex; flex-wrap: wrap; justify-content: center; gap: 0.5rem 1.75rem;
-  font-weight: 600; color: var(--mullion);
+.track { --label-w: 190px; --bar-w: 14px; --dot-col: 30px; }
+.era {
+  position: relative; display: grid;
+  grid-template-columns: var(--label-w) minmax(0, 1fr);
+  padding: 0.9rem 0;
 }
-.tl-legend li { display: inline-flex; align-items: center; gap: 0.4rem; }
-.tl-swatch { width: 14px; height: 14px; border-radius: 50%; background: var(--type); border: 2px solid var(--yew); }
-.tl-legend .icon { color: var(--weathered-stone); }
+.era::before { /* this era's piece of the track */
+  content: ""; position: absolute; top: 0; bottom: 0;
+  left: calc(var(--label-w) + (var(--dot-col) - var(--bar-w)) / 2);
+  width: var(--bar-w); background: var(--era);
+}
+.era:first-child::before { border-radius: 999px 999px 0 0; }
+.era:last-child::before  { border-radius: 0 0 999px 999px; }
 
-.tl-list { list-style: none; margin: 0; padding: 0; position: relative; }
-.tl-list::before { /* the vertical line */
-  content: ""; position: absolute; top: 0.5rem; bottom: 0.5rem; left: 50%;
-  width: 2px; margin-left: -1px; background: var(--limestone);
+.era-label {
+  position: sticky; top: 1rem; align-self: start;
+  text-align: right; padding: 0.55rem 1.1rem 0 0;
 }
-.tl-item { display: grid; grid-template-columns: 1fr 48px 1fr; align-items: start; margin-bottom: 1.25rem; }
+.era-label p { margin: 0; }
+.era-name { font-family: var(--font-head); font-weight: 700; font-size: 1.1rem; line-height: 1.25; color: var(--yew); }
+.era-meta { color: var(--weathered-stone); font-size: 0.9rem; margin-top: 0.2rem !important; }
+
+.era-events { list-style: none; margin: 0; padding: 0; }
+.tl-item {
+  display: grid; grid-template-columns: var(--dot-col) minmax(0, 1fr);
+  gap: 1rem; align-items: start; margin-bottom: 0.9rem;
+}
 .tl-item:last-child { margin-bottom: 0; }
 .tl-dot {
-  grid-column: 2; grid-row: 1; justify-self: center; margin-top: 1.1rem;
-  width: 18px; height: 18px; border-radius: 50%;
-  background: var(--type); border: 3px solid var(--yew); position: relative; z-index: 1;
+  justify-self: center; margin-top: 1rem; position: relative; z-index: 1;
+  width: 20px; height: 20px; border-radius: 50%;
+  background: var(--dot); border: 3px solid var(--yew);
+  box-shadow: 0 0 0 2px var(--lichen-white);
 }
 .tl-card {
-  grid-row: 1; background: var(--tint); border: 1px solid var(--type);
-  border-radius: var(--radius); padding: 0.8rem 1.1rem; color: var(--ink);
+  background: var(--fill); color: var(--ink);
+  border: 1px solid var(--edge); border-left-width: 5px;
+  border-radius: var(--radius); padding: 0.75rem 1.1rem;
 }
-.tl-card .tl-title, .tl-card .tl-meta, .tl-card .tl-icon { color: var(--ink); }
-.tl-item:nth-child(odd) .tl-card  { grid-column: 1; text-align: right; border-right: 5px solid var(--type); }
-.tl-item:nth-child(even) .tl-card { grid-column: 3; border-left: 5px solid var(--type); }
-.section .tl-title { font-size: 1.05rem; margin: 0 0 0.2rem; }
-.tl-icon { font-size: 0.9em; margin-right: 0.4rem; }
+.tl-label {
+  margin: 0 0 0.15rem; font-size: 0.75rem; font-weight: 700;
+  letter-spacing: 0.06em; text-transform: uppercase; color: var(--ink);
+}
+.section .tl-title { font-size: 1.05rem; margin: 0 0 0.2rem; color: var(--head); }
+.tl-title a { color: inherit; text-decoration: none; }
+.tl-title a:hover { text-decoration: underline; }
+.tl-icon { font-size: 0.9em; margin-right: 0.45rem; color: var(--ink); opacity: 0.85; }
 .tl-org { margin: 0; font-size: 0.95rem; }
-.tl-meta { margin: 0.2rem 0 0; font-size: 0.88rem; }
+.tl-meta { margin: 0.2rem 0 0; font-size: 0.88rem; color: var(--ink); opacity: 0.85; }
+
+/* Awards and papers: compact boxes showing only the name; click to see the rest */
+.tl-award, .tl-paper { margin-bottom: 0.6rem; }
+.tl-award .tl-card, .tl-paper .tl-card { max-width: 600px; padding: 0; border-left-width: 4px; }
+.tl-award .tl-dot, .tl-paper .tl-dot { width: 14px; height: 14px; border-width: 2px; margin-top: 0.72rem; }
+.tl-card summary {
+  display: flex; align-items: baseline; gap: 0.45rem;
+  padding: 0.45rem 0.85rem; cursor: pointer; list-style: none;
+  font-family: var(--font-head); font-weight: 600; font-size: 0.93rem; line-height: 1.3; color: var(--head);
+}
+.tl-card summary::-webkit-details-marker { display: none; }
+.tl-card summary .tl-icon { margin-right: 0; }
+.tl-card summary::after { /* the dropdown arrow */
+  content: ""; flex: none; margin-left: auto; align-self: center;
+  width: 7px; height: 7px; border-right: 2px solid var(--ink); border-bottom: 2px solid var(--ink);
+  transform: rotate(45deg); transition: transform 0.15s;
+}
+.tl-card[open] summary::after { transform: rotate(-135deg); }
+.tl-card summary:hover .tl-name { text-decoration: underline; }
+.tl-card summary:focus-visible { outline: 2px solid var(--reed); outline-offset: 2px; border-radius: 6px; }
+.tl-more { padding: 0 0.85rem 0.55rem 2.25rem; }
+.tl-more p { margin: 0; }
+.tl-more .tl-label { font-size: 0.7rem; margin-bottom: 0.05rem; }
+.tl-more .tl-org { font-size: 0.88rem; }
+.tl-link { margin-top: 0.2rem !important; font-size: 0.88rem; font-weight: 600; }
+.tl-link a { color: var(--ink); }
 
 /* ---------- CV page ---------- */
 .cv-header {
@@ -228,16 +271,15 @@ main > h1 { font-size: 2.4rem; }
   .hero-photo { max-width: 220px; }
   .hero h1 { font-size: 2rem; }
 
-  .tl-list::before { left: 11px; }
-  .tl-item { grid-template-columns: 24px 1fr; gap: 0.75rem; }
-  .tl-dot { grid-column: 1; }
-  .tl-item:nth-child(odd) .tl-card,
-  .tl-item:nth-child(even) .tl-card {
-    grid-column: 2; text-align: left;
-    border-right: 1px solid var(--type); border-left: 5px solid var(--type);
-  }
 
   .cv-entry { grid-template-columns: 1fr; gap: 0.2rem; }
+
+  .track { --label-w: 0px; }
+  .era { grid-template-columns: minmax(0, 1fr); }
+  .era-label {
+    position: static; text-align: left;
+    padding: 0 0 0.6rem calc(var(--dot-col) + 1rem);
+  }
 }
 
 /* ---------- Printing the CV page ---------- */

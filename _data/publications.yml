@@ -5,7 +5,7 @@
 #
 #  Optional lines:
 #    doi:     makes a [DOI] link
-#    summary: the "In one sentence" line (Publications page only)
+#    summary: the "Description" box (Publications page only)
 #    note:    small tag after the journal, e.g. "Preprint"
 #    links:   extra bracket links, e.g.
 #               links:

@@ -4,10 +4,10 @@
   url: "/"
 - title: "Publications"
   url: "/publications/"
-- title: "CV"
-  url: "/cv/"
 
-# To show the Resources page later, delete the "# " at the start of the next two lines
-# (and set published: true at the top of resources.md).
+# Pages that are built but switched off. To show one, delete the "# " at the
+# start of its two lines (and set published: true at the top of that page's file).
+# - title: "CV"
+#   url: "/cv/"
 # - title: "Resources"
 #   url: "/resources/"

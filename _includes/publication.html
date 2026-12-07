@@ -1,6 +1,6 @@
 {% comment %}
   Shows one paper as a numbered list item. Expects a variable named "pub"
-  (set by a for-loop). Set show_summary to true to show the "In one sentence" line.
+  (set by a for-loop). Set show_summary to true to show the "Description" line.
 {% endcomment %}
 {% capture bold_name %}<strong>{{ site.data.profile.author_name }}</strong>{% endcapture %}
 <li class="pub">
@@ -8,7 +8,7 @@
   <p class="pub-authors">{{ pub.authors | replace: site.data.profile.author_name, bold_name }}</p>
   <p class="pub-meta"><em>{{ pub.journal }}</em>, {{ pub.year }}{% if pub.note %}<span class="tag">{{ pub.note }}</span>{% endif %}</p>
   {% if show_summary and pub.summary %}
-    <p class="pub-summary"><span class="pub-summary-label">In one sentence</span>{{ pub.summary }}</p>
+    <p class="pub-summary"><span class="pub-summary-label">Description</span>{{ pub.summary }}</p>
   {% endif %}
   <p class="pub-links">
     {% if pub.doi %}<a href="https://doi.org/{{ pub.doi }}">[DOI]</a>{% endif %}

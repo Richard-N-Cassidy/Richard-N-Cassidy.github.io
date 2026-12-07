@@ -1,77 +1,127 @@
 # ============================================================
-#  ABOUT PAGE TIMELINE — one line of entries, oldest first
+#  ABOUT PAGE TIMELINE
 #
-#  type sets the color and icon. Use one of:
-#    education   (blue)
-#    research    (green)
-#    award       (gold)
+#  Each block below is one stretch of time (an "era"). It shows as a colored
+#  segment of the track on the left, with its events as points on that segment.
+#  Newest era first. Inside each era, newest event first.
 #
-#  To add an entry: copy a block that starts with "- type:" and edit it.
-#  Leave out location if it doesn't apply.
+#  color: the track color for that era. Use a palette name:
+#         reed, river-blue, limestone, meadow, yew, lichen-gold
+#
+#  Event types:
+#    education, research   plain card
+#    award, paper          gold card with a label
+#  Optional event lines:  location: "City, ST"   url: makes the title a link
 # ============================================================
 
-- type: education
-  title: "B.S. Biology, Magna Cum Laude"
-  org: "Creighton University, Honors Program"
-  location: "Omaha, NE"
-  dates: "2015 – 2019"
-
-- type: education
-  title: "Honors Program Semester"
-  org: "University of Glasgow"
-  location: "Glasgow, UK"
-  dates: "Fall 2017"
-
-- type: research
-  title: "Summer Student Fellow"
-  org: "University of Nebraska Medical Center, Eppley Institute for Research in Cancer"
-  location: "Omaha, NE"
-  dates: "2017 – 2018"
-
-- type: research
-  title: "Undergraduate Research Assistant"
-  org: "Creighton University, Biology Department"
-  location: "Omaha, NE"
-  dates: "2018 – 2019"
-
-- type: award
-  title: "NASA Nebraska"
-  org: "Nebraska Academy of Sciences"
-  dates: "2018 – 2019"
-
-- type: research
-  title: "Postbaccalaureate Research Fellow"
-  org: "National Institutes of Health (NIDA and NIA)"
-  location: "Baltimore, MD"
-  dates: "2019 – 2021"
-
-- type: award
-  title: "NIH Intramural Postbaccalaureate Fellowship"
-  org: "National Institutes of Health"
-  dates: "2019 – 2021"
-
-- type: award
-  title: "Outstanding Poster Award"
-  org: "NIH Postbaccalaureate Poster Day"
-  dates: "2021"
-
-- type: education
-  title: "Ph.D. Candidate, Molecular and Cellular Biology"
-  org: "Van Andel Institute, Department of Epigenetics, Fondufe-Mittendorf Lab"
+- era: "Van Andel Institute"
   location: "Grand Rapids, MI"
-  dates: "2021 – present"
+  years: "2021 – present"
+  color: reed
+  events:
+    - type: paper
+      title: "Early metabolic rewiring precedes arsenic-induced carcinogenesis in human lung epithelial cells"
+      org: "Archives of Toxicology"
+      dates: "2026"
+      url: "https://doi.org/10.1007/s00204-026-04555-0"
 
-- type: award
-  title: "FASEB Travel Award"
-  org: "Mobile DNA Conference, Malahide, Ireland"
-  dates: "2022"
+    - type: paper
+      title: "SATB2 dysregulation generates a novel circular RNA and drives KRAS-like transcriptional reprogramming and transformation-associated phenotypes"
+      org: "Cell Communication and Signaling"
+      dates: "2026"
+      url: "https://doi.org/10.1186/s12964-026-03021-9"
 
-- type: award
-  title: "NSF Graduate Research Fellowship"
-  org: "National Science Foundation"
-  dates: "2023 – present"
+    - type: award
+      title: "Travel Scholarship - 17th International Conference on Toxicology - Beijing, China"
+      org: "VAI Metabolism and Nutrition Program"
+      dates: "2025"
 
-- type: award
-  title: "Travel Scholarship"
-  org: "VAI Metabolism and Nutrition Program"
-  dates: "2025"
+    - type: paper
+      title: "SELEX identifies high-affinity RNA targets for chromatin-binding proteins PARP1 and MeCP2"
+      org: "iScience"
+      dates: "2025"
+      url: "https://doi.org/10.1016/j.isci.2025.113299"
+
+    - type: paper
+      title: "Aberrant expression of histone H2B variants reshape chromatin and alter oncogenic gene expression programs"
+      org: "bioRxiv (preprint)"
+      dates: "2024"
+      url: "https://doi.org/10.1101/2024.11.18.624207"
+
+    - type: award
+      title: "NSF Graduate Research Fellowship"
+      org: "National Science Foundation"
+      dates: "2023 – present"
+
+    - type: paper
+      title: "Epigenomic reprogramming in iAs-mediated carcinogenesis"
+      org: "Advances in Pharmacology"
+      dates: "2023"
+      url: "https://doi.org/10.1016/bs.apha.2022.08.004"
+
+    - type: award
+      title: "Travel Award - Mobile DNA Conference - Malahide, Ireland"
+      org: "FASEB"
+      dates: "2022"
+
+    - type: education
+      title: "Started Ph.D. in Molecular and Cellular Biology at Van Andel Institute"
+      org: "Department of Epigenetics, Fondufe-Mittendorf Lab"
+      dates: "August 2021"
+
+- era: "National Institutes of Health"
+  location: "Baltimore, MD"
+  years: "2019 – 2021"
+  color: river-blue
+  events:
+
+    - type: award
+      title: "Outstanding Poster Award"
+      org: "NIH Postbaccalaureate Poster Day"
+      dates: "2021"
+
+    - type: research
+      title: "Started Postbaccalaureate Research Fellowship at the National Institutes of Health"
+      org: "National Institute on Drug Abuse | National Institute on Aging"
+      dates: "July 2019"
+
+- era: "Creighton University & University of Nebraska Medical Center"
+  location: "Omaha, NE"
+  years: "2015 – 2019"
+  color: limestone
+  events:
+  
+    - type: education
+      title: "Graduated with B.S. Biology, Honors Program, Magna Cum Laude"
+      org: "Creighton University"
+      dates: "May 2019"
+    
+    - type: award
+      title: "NASA Nebraska Space Grant Fellowship"
+      org: "Nebraska Academy of Sciences"
+      dates: "2018 – 2019"
+
+    - type: research
+      title: "Undergraduate Research Assistant - Cavanaugh Laboratory"
+      org: "Creighton University, Biology Department"
+      dates: "2018 – 2019"
+
+    - type: research
+      title: "Summer Student Fellow - Black Laboratory"
+      org: "University of Nebraska Medical Center, Eppley Institute for Research in Cancer"
+      dates: "2018"
+
+    - type: education
+      title: "University of Glasgow Honors Program"
+      location: "Glasgow, UK"
+      dates: "Fall 2017"
+
+    - type: research
+      title: "Summer Student Fellow - Pavlov Laboratory"
+      org: "University of Nebraska Medical Center, Eppley Institute for Research in Cancer"
+      dates: "2017"
+
+    - type: education
+      title: "Started at Creighton University"
+      org: "Creighton University"
+      dates: "August 2015"

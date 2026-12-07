@@ -7,12 +7,11 @@ v1 · 2026-12-06 · This file stays in your folder and is never shown on the sit
 | To change… | Edit this file |
 |---|---|
 | Name, job title, bio, email, profile links | `_data/profile.yml` |
-| Papers (Publications page and CV) | `_data/publications.yml` |
-| About page timeline (education, research and awards on one line) | `_data/timeline.yml` |
-| Everything else on the CV page | `_data/cv.yml` |
+| Papers (Publications page) | `_data/publications.yml` |
+| About page timeline (track by place; awards and papers in gold) | `_data/timeline.yml` |
+| CV page (switched off for now) | `_data/cv.yml` |
 | Menu in the header | `_data/navigation.yml` |
 | Photo | replace `assets/img/profile.jpg` (keep the same name) |
-| Downloadable CV | put the new PDF in `assets/pdf/`, then update `cv_pdf:` in `_data/profile.yml` |
 | Colors and fonts | the `:root` block at the top of `assets/css/style.css` |
 
 You should never need to touch `_layouts/`, `_includes/`, `index.html`, `publications.html` or `cv.html`.
@@ -39,19 +38,36 @@ Paste this at the top of the `published:` list in `_data/publications.yml`:
     summary: "One plain-language sentence about the finding."
 ```
 
-Add a `summary:` line if you want the “In one sentence” box. Then delete the paper from `in_progress:` if it was listed there (that list is never shown on the site).
+Add a `summary:` line if you want the “Description” box. Then delete the paper from `in_progress:` if it was listed there (that list is never shown on the site).
 
 ### Example: add a timeline entry
 
-In `_data/timeline.yml`, at the point in time where it belongs. `type` sets the color: `education`, `research` or `award`.
+In `_data/timeline.yml`, find the right place (era) and paste the entry at the top of its `events:` list. `type` is `education`, `research`, `award` or `paper`; awards and papers are highlighted in gold.
 
 ```yaml
-- type: research
-  title: "Postdoctoral Fellow"
-  org: "Institution name"
-  location: "City, ST"
-  dates: "2027 – present"
+    - type: award
+      title: "Award name"
+      org: "Who gave it"
+      dates: "2027"
 ```
+
+### Example: start a new place on the track (e.g. a postdoc)
+
+Paste this at the very top of `_data/timeline.yml`. `color` is one of the palette names listed at the top of that file.
+
+```yaml
+- era: "New Institution"
+  location: "City, ST"
+  years: "2027 – present"
+  color: meadow
+  events:
+    - type: research
+      title: "Postdoctoral Fellow"
+      org: "Lab or department"
+      dates: "2027 – present"
+```
+
+A new paper goes in two places: `_data/publications.yml` (Publications page) and `_data/timeline.yml` as a `type: paper` entry with `url:` set to its DOI link.
 
 ## Publish your changes
 
@@ -61,8 +77,9 @@ In `_data/timeline.yml`, at the point in time where it belongs. `type` sets the 
 
 **If the site doesn't update:** go to your repository on GitHub and click the **Actions** tab. A red ✗ means the build failed. Click it to see the error. It is almost always a `.yml` indentation problem or a missing closing quote on the line it names.
 
-## Turn on the Resources page (later)
+## Turn on the Resources or CV page (later)
 
-1. In `resources.md`, change `published: false` to `published: true` and write your content.
-2. In `_data/navigation.yml`, delete the `# ` at the start of the two Resources lines.
-3. Commit and push.
+1. In `resources.md` (or `cv.html`), change `published: false` to `published: true`. Write your content if it's the Resources page.
+2. In `_data/navigation.yml`, delete the `# ` at the start of that page's two lines.
+3. For the CV page's download button: put your public CV PDF in `assets/pdf/` and check `cv_pdf:` in `_data/profile.yml` matches its name. Your earlier public CV copy is in `things to add/`.
+4. Commit and push.

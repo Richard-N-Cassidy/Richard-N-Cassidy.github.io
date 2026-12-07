@@ -16,31 +16,44 @@ layout: default
           <li><a href="{{ link.url }}" aria-label="{{ link.label }}" title="{{ link.label }}">{% include icon.html %}</a></li>
         {% endfor %}
       </ul>
-      {% assign icon_name = "download" %}
-      <a class="btn-cta" href="{{ p.cv_pdf | relative_url }}">{% include icon.html %} Download CV</a>
     </div>
   </div>
 </section>
 
 <section class="section" id="timeline">
   <h2>Timeline</h2>
-  <ul class="tl-legend" aria-label="Legend">
-    {% assign icon_name = "education" %}<li class="tl-education"><span class="tl-swatch"></span>{% include icon.html %} Education</li>
-    {% assign icon_name = "research" %}<li class="tl-research"><span class="tl-swatch"></span>{% include icon.html %} Research</li>
-    {% assign icon_name = "award" %}<li class="tl-award"><span class="tl-swatch"></span>{% include icon.html %} Awards</li>
-  </ul>
-
-  <ol class="tl-list">
-    {% for item in site.data.timeline %}
-      {% assign icon_name = item.type %}
-      <li class="tl-item tl-{{ item.type }}">
-        <div class="tl-card">
-          <h3 class="tl-title"><span class="tl-icon">{% include icon.html %}</span>{{ item.title }}</h3>
-          <p class="tl-org">{{ item.org }}</p>
-          <p class="tl-meta">{% if item.location and item.location != "" %}{{ item.location }} · {% endif %}{{ item.dates }}</p>
+  <div class="track">
+    {% for era in site.data.timeline %}
+      <div class="era" style="--era: var(--{{ era.color | default: 'reed' }})">
+        <div class="era-label">
+          <p class="era-name">{{ era.era }}</p>
+          <p class="era-meta">{{ era.years }}{% if era.location %}<br>{{ era.location }}{% endif %}</p>
         </div>
-        <span class="tl-dot" aria-hidden="true"></span>
-      </li>
+        <ol class="era-events">
+          {% for item in era.events %}
+            {% assign icon_name = item.type %}
+            <li class="tl-item tl-{{ item.type }}">
+              <span class="tl-dot" aria-hidden="true"></span>
+              {% if item.type == "award" or item.type == "paper" %}
+                <details class="tl-card">
+                  <summary><span class="tl-icon">{% include icon.html %}</span><span class="tl-name">{{ item.title }}</span></summary>
+                  <div class="tl-more">
+                    <p class="tl-label">{% if item.type == "award" %}Award{% else %}Publication{% endif %} · {{ item.dates }}</p>
+                    <p class="tl-org">{{ item.org }}</p>
+                    {% if item.url %}<p class="tl-link"><a href="{{ item.url }}">{% if item.type == "paper" %}Read the paper{% else %}More information{% endif %} →</a></p>{% endif %}
+                  </div>
+                </details>
+              {% else %}
+                <div class="tl-card">
+                  <h3 class="tl-title"><span class="tl-icon">{% include icon.html %}</span>{% if item.url %}<a href="{{ item.url }}">{{ item.title }}</a>{% else %}{{ item.title }}{% endif %}</h3>
+                  <p class="tl-org">{{ item.org }}</p>
+                  <p class="tl-meta">{% if item.location and item.location != "" %}{{ item.location }} · {% endif %}{{ item.dates }}</p>
+                </div>
+              {% endif %}
+            </li>
+          {% endfor %}
+        </ol>
+      </div>
     {% endfor %}
-  </ol>
+  </div>
 </section>
